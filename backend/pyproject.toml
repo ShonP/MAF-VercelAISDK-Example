@@ -1,0 +1,19 @@
+[project]
+name = "maf-vercel-ai-sdk-backend"
+version = "0.1.0"
+description = "FastAPI backend bridging Microsoft Agent Framework to the Vercel AI SDK Data Stream Protocol."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "agent-framework>=0.1.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
